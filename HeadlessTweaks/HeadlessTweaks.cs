@@ -133,7 +133,6 @@ namespace HeadlessTweaks
             NewHeadlessCommands.Init(harmony);
             MessageCommands.Init();
             AutoInviteOptOut.Init(harmony);
-            SmartAutosave.Init(harmony);
 
             if (config.GetValue(DisableInteractivePrompt))
                 DisableInteractiveCommandLine.Init(harmony);
